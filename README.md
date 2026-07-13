@@ -241,15 +241,8 @@ notebook/Road_Accident_Analysis_Fixed.ipynb
 
 ---
 
-## 👨‍💻 Author
-
-**Tushar Kacha**
-
-M.Sc. Data Science Student
-Marwadi University, Rajkot
-
 GitHub: https://github.com/tkacha467
 
 ---
 
-## ⭐ If you found this project useful, consider giving it a star!
+
